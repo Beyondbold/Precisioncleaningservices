@@ -162,17 +162,15 @@ button{ font-family:inherit; cursor:pointer; }
   position:relative;
 }
 .logo{ display:flex; align-items:center; gap:11px; }
-.logo-mark{
-  width:36px; height:36px; flex:none;
-  border-radius:var(--radius-sm);
-  background:var(--ink);
-  position:relative;
-  display:grid; place-items:center;
-  transition:transform .25s var(--ease);
+.logo-text, .main-nav a, .header-phone{ white-space:nowrap; }
+.logo-img{ width:52px; height:52px; flex:none; display:block; transition:transform .25s var(--ease); }
+.logo:hover .logo-img{ transform:scale(1.05); }
+@media (min-width:981px) and (max-width:1240px){
+  .header-phone span{ display:none; }
 }
-.logo:hover .logo-mark{ transform:scale(1.05); }
-.logo-mark span{
-  width:12px; height:12px; border-radius:3px; background:var(--clean);
+@media (min-width:981px) and (max-width:1080px){
+  .header-bar{ gap:14px; }
+  .main-nav a{ padding-left:10px; padding-right:10px; }
 }
 .logo-text{ display:flex; flex-direction:column; line-height:1.15; }
 .logo-text b{ font-family:var(--display); font-weight:700; font-size:16.5px; letter-spacing:0; }
@@ -365,7 +363,6 @@ section{ padding:96px var(--edge); }
 .site-footer{ background:var(--ink); color:var(--paper); padding:68px var(--edge) 30px; }
 .footer-grid{ max-width:var(--maxw); margin:0 auto; display:grid; grid-template-columns:1.4fr 1fr 1fr 1fr; gap:40px; }
 .footer-grid .logo-text b{ color:#fff; }
-.footer-grid .logo-mark{ background:rgba(255,255,255,.12); }
 .footer-desc{ color:rgba(250,249,246,.6); font-size:14px; margin-top:16px; max-width:32ch; line-height:1.65; }
 .footer-social{ display:flex; gap:10px; margin-top:22px; }
 .footer-social a{ width:38px; height:38px; border-radius:50%; background:rgba(255,255,255,.08); display:grid; place-items:center; transition:background .2s var(--ease); }
@@ -534,12 +531,12 @@ section{ padding:96px var(--edge); }
 </head>
 <body>
 
-<div class="alert-bar">Water, sewage, or mold emergency? <a href="tel:+12072279133">Call (207) 227-9133</a></div>
+<div class="alert-bar">Water, sewage, or mold emergency? <a href="tel:+12073251408">Call (207) 325-1408</a></div>
 
 <header class="site-header">
   <div class="header-bar">
     <a class="logo" href="index.html">
-      <div class="logo-mark"><span></span></div>
+      <img class="logo-img" src="/assets/logo.png" alt="Precision Cleaning &amp; Remediation logo" width="52" height="52">
       <div class="logo-text"><b>PRECISION</b><small>Cleaning Services</small></div>
     </a>
     <nav class="main-nav" id="main-nav">
@@ -550,9 +547,9 @@ section{ padding:96px var(--edge); }
       <a href="contact.html" aria-current="page">Contact</a>
     </nav>
     <div class="header-actions">
-      <a class="header-phone" href="tel:+12072279133">
+      <a class="header-phone" href="tel:+12073251408">
         <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-        <span>(207) 227-9133</span>
+        <span>(207) 325-1408</span>
       </a>
       <a class="btn btn-primary" href="contact.html">Get a Free Quote</a>
       <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
@@ -639,7 +636,7 @@ section{ padding:96px var(--edge); }
       </div>
 
       <div class="field-file">
-        <span>Have photos of the space or damage? Send us this form first, then text or email them to <a href="tel:+12072279133" style="color:var(--precision); font-weight:600;">(207) 227-9133</a> — helps us quote accurately.</span>
+        <span>Have photos of the space or damage? Send us this form first, then text or email them to <a href="tel:+12073251408" style="color:var(--precision); font-weight:600;">(207) 325-1408</a> — helps us quote accurately.</span>
       </div>
 
       <button type="submit" class="btn btn-primary btn-block btn-lg" style="margin-top:20px;">Request My Free Quote</button>
@@ -651,7 +648,7 @@ section{ padding:96px var(--edge); }
       <div class="info-card">
         <div class="info-row">
           <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          <div><b>Phone</b><span><a href="tel:+12072279133">(207) 227-9133</a></span></div>
+          <div><b>Phone</b><span><a href="tel:+12073251408">(207) 325-1408</a></span></div>
         </div>
         <div class="info-row">
           <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="m22 6-10 7L2 6"/></svg>
@@ -683,7 +680,7 @@ section{ padding:96px var(--edge); }
   <div class="footer-grid">
     <div>
       <a class="logo" href="index.html">
-        <div class="logo-mark"><span></span></div>
+        <img class="logo-img" src="/assets/logo.png" alt="Precision Cleaning &amp; Remediation logo" width="52" height="52">
         <div class="logo-text"><b>PRECISION</b><small>Cleaning Services</small></div>
       </a>
       <p class="footer-desc">Emergency water damage, sewage, and mold cleanup — plus commercial and residential cleaning — serving Aroostook County, Maine.</p>
@@ -716,7 +713,7 @@ section{ padding:96px var(--edge); }
     <div class="footer-col">
       <h5>Contact</h5>
       <ul>
-        <li><a href="tel:+12072279133">(207) 227-9133</a></li>
+        <li><a href="tel:+12073251408">(207) 325-1408</a></li>
         <li><a href="mailto:info@precisioncleaningservices.co">info@precisioncleaningservices.co</a></li>
         <li><a href="https://m.me/PCScleaning1" target="_blank" rel="noopener">Message on Facebook</a></li>
       </ul>
@@ -728,7 +725,7 @@ section{ padding:96px var(--edge); }
   </div>
 </footer>
 
-<a class="call-bar" href="tel:+12072279133" aria-label="Call Precision Cleaning Services now"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call Now: (207) 227-9133</a>
+<a class="call-bar" href="tel:+12073251408" aria-label="Call Precision Cleaning Services now"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call Now: (207) 325-1408</a>
 
 <a class="fb-fab" href="https://m.me/PCScleaning1" target="_blank" rel="noopener" aria-label="Message us on Facebook">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
